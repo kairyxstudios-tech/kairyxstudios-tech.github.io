@@ -1,79 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Explore mobile applications created by Kairyx Studios, including Mind Signal, Circle War Studio, and Astral Journey.">
-<title>Kairyx Studios – Apps</title>
-<link rel="stylesheet" href="style.css">
-<style>
-  .apps-intro { max-width: 760px; margin: 0 auto; text-align: center; }
-  .apps-grid { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; padding: 0 20px; }
-  .app-card { text-align: center; padding: 28px 22px; border-radius: 18px; }
-  .app-card img { width: 112px; height: 112px; object-fit: contain; margin: 0 auto 16px; border-radius: 22px; }
-  .app-card h3 { margin: 8px 0; }
-  .app-card p { line-height: 1.65; }
-  .app-status { display: inline-block; margin: 5px 0 12px; padding: 5px 12px; border-radius: 999px; font-size: .82rem; font-weight: 700; }
-  .status-live { color: #147a48; background: #dff8e9; }
-  .status-soon { color: #7651b5; background: #eee5ff; }
-  .app-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 16px; }
-  .text-link { display: inline-block; margin-top: 12px; }
-  .app-placeholder { width: 112px; height: 112px; margin: 0 auto 16px; display: grid; place-items: center; border-radius: 22px; color: white; font-size: 2rem; font-weight: 800; background: linear-gradient(135deg, #162e54, #29204e 60%, #51294d); }
-  @media (max-width: 600px) { .app-card { padding: 24px 18px; } }
-</style>
-</head>
-<body>
-
-<header>
-  <h1>Kairyx Studios</h1>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="apps.html">Apps</a>
-    <a href="mobile-dev.html">Mobile</a>
-    <a href="game-dev.html">Games</a>
-    <a href="uiux.html">UI/UX</a>
-    <a href="creative-tech.html">Tech</a>
-  </nav>
-</header>
-
-<section class="hero" style="min-height:45vh;">
-  <div class="apps-intro">
-    <h2>Our Apps</h2>
-    <p>Explore the applications created by Kairyx Studios. More experiences are on the way.</p>
-  </div>
-</section>
-
-<section>
-  <div class="apps-grid">
-    <article class="card app-card">
-      <div class="app-placeholder" aria-hidden="true">MS</div>
-      <h3>Mind Signal</h3>
-      <span class="app-status status-live">Available on Google Play</span>
-      <p>Discover Mind Signal, a mobile app by Kairyx Studios.</p>
-      <div class="app-actions">
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.aistudio.mindsignal.pvywdg" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
-      </div>
-    </article>
-
-    <article class="card app-card">
-      <div class="app-placeholder" aria-hidden="true">CW</div>
-      <h3>Circle War Studio</h3>
-      <span class="app-status status-soon">Coming December 15, 2026</span>
-      <p>Create 2D circle battles, customize arenas and competitors, run simulations, and record or export battles for your content.</p>
-      <div class="app-actions">
-        <a class="btn" href="circle-war-studio-privacy.html">Privacy Policy</a>
-      </div>
-    </article>
-
-    <article class="card app-card">
-      <div class="app-placeholder" aria-hidden="true">AJ</div>
-      <h3>Astral Journey</h3>
-      <p>Our astral projection and meditation application.</p>
-      <p>More information and store links will be added here.</p>
-    </article>
-  </div>
-</section>
-
-<footer>© 2026 Kairyx Studios</footer>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b14"><meta name="description" content="Explore Mind Signal, Circle War Studio and Astral Journey from Kairyx Studios.">
+<title>Apps | Kairyx Studios</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span>KAIRYX</span> STUDIOS</a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav class="nav-links" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="apps.html" aria-current="page">Apps</a><a href="mobile-dev.html">Mobile</a><a href="game-dev.html">Games</a><a href="uiux.html">UI/UX</a><a href="creative-tech.html">Tech</a></nav>
+</div></header><main>
+<section class="page-hero"><div class="container"><div class="eyebrow">The Kairyx portfolio</div><h1>Our apps. <span class="gradient">Our creations.</span></h1><p>Explore applications from Kairyx Studios. New experiences are in development and will be added as they launch.</p></div></section>
+<section class="section" style="padding-top:24px"><div class="container"><div class="product-grid">
+<article class="card product-card"><div class="product-art"><div class="app-symbol" aria-hidden="true">MS</div></div><div class="product-copy"><div class="product-top"><h2>Mind Signal</h2><span class="status">Available now</span></div><p>Mind Signal is a mobile application by Kairyx Studios, published on Google Play.</p><div class="product-links"><a class="text-link" href="https://play.google.com/store/apps/details?id=com.aistudio.mindsignal.pvywdg" target="_blank" rel="noopener noreferrer">Get it on Google Play ↗</a></div></div></article>
+<article class="card product-card"><div class="product-art"><img src="assets/circle-war-studio.webp" alt="Circle War Studio battle setup screen showing a polygon arena and five colored circles"></div><div class="product-copy"><div class="product-top"><h2>Circle War Studio</h2><span class="status soon">Coming December 15, 2026</span></div><p>A 2D battle-creation app for content creators. Set up arenas, customize circles and battle settings, run simulations, and record or export battles as videos.</p><div class="product-links"><a class="text-link" href="circle-war-studio-privacy.html">Privacy Policy ↗</a></div></div></article>
+<article class="card product-card"><div class="product-art"><div class="app-symbol" aria-hidden="true">AJ</div></div><div class="product-copy"><div class="product-top"><h2>Astral Journey</h2><span class="status soon">Studio product</span></div><p>An application from Kairyx Studios focused on astral projection and meditation.</p><div class="product-links"><span class="muted">More details coming soon</span></div></div></article>
+</div></div></section>
+<section class="section"><div class="container"><div class="cta"><div><h2>Stay connected with the studio.</h2><p>For product questions and other enquiries, contact us.</p></div><a class="btn" href="mailto:kairyxstudios@email.com">Get in touch</a></div></div></section>
+</main><footer class="site-footer"><div class="container footer-row"><span>© 2026 Kairyx Studios. All rights reserved.</span><div class="footer-links"><a href="apps.html">Apps</a><a href="mailto:kairyxstudios@email.com">Contact</a></div></div></footer><script>
+(()=>{const b=document.querySelector('.menu-toggle');const n=document.querySelector('.nav-links');if(!b||!n)return;b.addEventListener('click',()=>{const opened=n.classList.toggle('open');b.setAttribute('aria-expanded',String(opened));});n.addEventListener('click',e=>{if(e.target.closest('a')){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
+</script></body></html>
