@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b14">
+<meta name="description" content="Ring Escape Studio by Kairyx Studios creates satisfying ring-escape simulation videos with custom music, Flow/Hold timelines, visual styles and vertical 60 FPS exports.">
+<title>Ring Escape Studio | Kairyx Studios</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="assets/ring-escape-studio-icon.png">
+<style>
+.ring-hero{padding:clamp(44px,8vw,88px) 0 38px}
+.ring-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr);gap:clamp(24px,5vw,64px);align-items:center}
+.ring-hero h1{margin:16px 0 18px;font:700 clamp(2.7rem,6.4vw,5rem)/1.04 'Space Grotesk',sans-serif;letter-spacing:-.055em}
+.ring-hero .intro{color:var(--muted);max-width:610px;font-size:clamp(1rem,2vw,1.16rem)}
+.ring-art{min-width:0;display:grid;place-items:center;position:relative;padding:clamp(24px,5vw,55px);border:1px solid var(--line);border-radius:28px;overflow:hidden;background:radial-gradient(ellipse at center,rgba(100,202,255,.13),transparent 66%),linear-gradient(145deg,rgba(19,25,47,.96),rgba(20,15,37,.93));box-shadow:0 20px 60px rgba(0,0,0,.2)}
+.ring-art img{width:min(100%,300px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:24%;box-shadow:0 18px 48px rgba(0,0,0,.35)}
+.ring-specs{margin-top:36px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:19px;background:rgba(16,23,41,.85)}
+.ring-spec{padding:clamp(11px,2.2vw,25px);display:flex;flex-direction:column;gap:3px;text-align:center}
+.ring-spec+.ring-spec{border-left:1px solid var(--line)}
+.ring-spec strong{font:600 clamp(.95rem,2.4vw,1.4rem) 'Space Grotesk',sans-serif}
+.ring-spec span{font-size:.82rem;color:var(--muted)}
+.ring-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ring-features .card h3,.ring-steps h3{margin:0 0 8px;font:600 1.14rem 'Space Grotesk',sans-serif}
+.ring-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:step;padding:0;list-style:none;margin:24px 0 0}
+.ring-steps li{border-top:1px solid var(--line);padding:18px 0;counter-increment:step}
+.ring-steps li:before{content:"0" counter(step);display:block;color:var(--blue);font-size:.85rem;font-weight:700;margin-bottom:10px}
+.ring-steps p{color:var(--muted);margin:0}
+.ring-note{border-left:3px solid var(--violet);padding:6px 0 6px 18px;margin:24px 0 0;color:var(--muted)}
+.ring-page .section{padding:44px 0}
+@media(max-width:800px){.ring-layout{grid-template-columns:1fr}.ring-art{max-width:460px;width:100%;margin-inline:auto}.ring-art img{max-width:220px}.ring-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.ring-features,.ring-steps{grid-template-columns:1fr}.ring-specs{margin-top:24px}.ring-spec{padding:13px 8px}.ring-spec span{font-size:.72rem}.ring-hero .actions .btn{width:100%}.ring-page .section{padding:30px 0}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span>KAIRYX</span> STUDIOS</a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="apps.html" aria-current="page">Apps</a><a href="mobile-dev.html">Mobile</a><a href="game-dev.html">Games</a><a href="uiux.html">UI/UX</a><a href="creative-tech.html">Tech</a>
+</nav></div></header>
+<main class="ring-page">
+<section class="ring-hero"><div class="container">
+<div class="ring-layout">
+<div>
+<span class="status soon">Preparing for closed testing</span>
+<h1>Ring Escape <span class="gradient">Studio</span></h1>
+<p class="intro">Turn bouncing balls, breaking rings and your own music into satisfying vertical videos. Design the simulation, choose when the ball should escape, and render the result straight from your Android device.</p>
+<div class="actions">
+<a class="btn" href="mailto:kairyxstudios@gmail.com?subject=Ring%20Escape%20Studio%20closed%20testing">Ask about testing</a>
+<a class="btn secondary" href="ring-escape-studio-privacy.html">Privacy policy</a>
+</div>
+</div>
+<div class="ring-art"><img src="assets/ring-escape-studio-icon.png" width="512" height="512" alt="Ring Escape Studio app icon"></div>
+</div>
+<div class="ring-specs">
+<div class="ring-spec"><strong>1080 × 1920</strong><span>Vertical MP4</span></div>
+<div class="ring-spec"><strong>60 FPS</strong><span>Video output</span></div>
+<div class="ring-spec"><strong>Android 9+</strong><span>Minimum OS</span></div>
+</div>
+</div></section>
+<section class="section"><div class="container">
+<div class="section-head"><h2>A studio built for short-form video creators</h2><p>Control the rhythm, appearance and final video in one app.</p></div>
+<div class="ring-features">
+<article class="card"><h3>Custom music</h3><p>Import a track you have permission to use, preview your chosen section, trim it and add an ending fade.</p></article>
+<article class="card"><h3>Flow &amp; Hold timeline</h3><p>Mark the sections where the ball should keep destroying rings and the sections where it should bounce. Generate a ring layout around those choices.</p></article>
+<article class="card"><h3>Physics &amp; live preview</h3><p>Experiment with ring patterns, speed, gravity and rotation. Replay the simulation before exporting.</p></article>
+<article class="card"><h3>Make it your own</h3><p>Customize ball and ring colors, gradients, background images, trails, sparks, camera motion and text overlays.</p></article>
+<article class="card"><h3>Local projects</h3><p>Save, reopen, duplicate and organize your projects on your device. Keep different styles and music timelines ready for your next video.</p></article>
+<article class="card"><h3>Render &amp; export</h3><p>Save portrait MP4 videos to a location you choose. Select Standard, High or Ultra quality and continue using the app during an export.</p></article>
+</div>
+</div></section>
+<section class="section"><div class="container">
+<div class="panel">
+<h2 class="content-title">From music to your next video</h2>
+<ol class="ring-steps">
+<li><h3>Build your scene</h3><p>Select the simulation settings and give your ball, rings and background a distinctive look.</p></li>
+<li><h3>Choose the rhythm</h3><p>Import audio and mark Flow and Hold sections, then preview the generated layout.</p></li>
+<li><h3>Export your creation</h3><p>Pick a video quality and render your project to a shareable MP4 file.</p></li>
+</ol>
+<p class="ring-note">The app has no subscription or paid tier. Basic tools and Standard/High exports are free; optional rewarded ads unlock custom music, advanced ball and ring styling, custom images and Ultra exports. An internet connection and ad availability are required for those unlocks.</p>
+</div></div></section>
+<section class="section"><div class="container">
+<div class="cta"><div><h2>Get in touch</h2><p>Have a question, a feature suggestion or feedback about testing?</p></div><div class="actions"><a class="btn" href="mailto:kairyxstudios@gmail.com">Contact Kairyx Studios</a><a class="btn secondary" href="apps.html">Explore all apps</a></div></div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container footer-row"><span>© 2026 Kairyx Studios. All rights reserved.</span><div class="footer-links"><a href="apps.html">All apps</a><a href="ring-escape-studio-privacy.html">Privacy policy</a><a href="mailto:kairyxstudios@gmail.com">Contact</a></div></div></footer>
+<script>(()=>{const b=document.querySelector('.menu-toggle');const n=document.querySelector('.nav-links');if(!b||!n)return;b.addEventListener('click',()=>{const opened=n.classList.toggle('open');b.setAttribute('aria-expanded',String(opened));});n.addEventListener('click',e=>{if(e.target.closest('a')){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script>
+</body></html>
